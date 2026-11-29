@@ -1,0 +1,28 @@
+
+# Python environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# dbt generated files
+**/target/
+**/logs/
+**/dbt_packages/
+
+# Credentials and private configuration
+**/profiles.yml
+**/profiles.yaml
+**/.user.yml
+**/.env
+**/.env.*
+**/*.pem
+**/*.p8
+
+# IDE and operating system files
+.vscode/
+.DS_Store
+Thumbs.db

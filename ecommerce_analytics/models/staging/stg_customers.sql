@@ -1,0 +1,2 @@
+select *
+from ECOMMERCE_DB.RAW.CUSTOMERS
