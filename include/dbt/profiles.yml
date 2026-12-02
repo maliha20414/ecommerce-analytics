@@ -1,0 +1,14 @@
+ecommerce_analytics:
+  outputs:
+    dev:
+      account: "{{ env_var('SNOWFLAKE_ACCOUNT') }}"
+      database: ECOMMERCE_DB
+      password: "{{ env_var('SNOWFLAKE_PASSWORD') }}"
+      role: ACCOUNTADMIN
+      schema: ANALYTICS
+      threads: 4
+      type: snowflake
+      user: MALIHAZERIN
+      warehouse: COMPUTE_WH
+      client_session_keep_alive: false
+  target: dev

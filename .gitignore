@@ -1,28 +1,30 @@
-
-# Python environments
+# Python
 .venv/
 venv/
 __pycache__/
-*.py[cod]
+*.pyc
 
-# Jupyter checkpoints
-.ipynb_checkpoints/
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Astro
+.astro/
+
+# IDE
+.vscode/
 
 # dbt generated files
-**/target/
-**/logs/
-**/dbt_packages/
+ecommerce_analytics/target/
+ecommerce_analytics/logs/
+ecommerce_analytics/dbt_packages/
 
-# Credentials and private configuration
-**/profiles.yml
-**/profiles.yaml
-**/.user.yml
-**/.env
-**/.env.*
-**/*.pem
-**/*.p8
-
-# IDE and operating system files
-.vscode/
+# OS files
 .DS_Store
 Thumbs.db
+
+# Airflow logs
+logs/
+
+# Local dbt credentials

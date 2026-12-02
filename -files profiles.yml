@@ -1,0 +1,36 @@
+[1mdiff --git a/.gitignore b/.gitignore[m
+[1mindex 508bf16..3d4806d 100644[m
+[1m--- a/.gitignore[m
+[1m+++ b/.gitignore[m
+[36m@@ -26,3 +26,30 @@[m [m__pycache__/[m
+ .vscode/[m
+ .DS_Store[m
+ Thumbs.db[m
+[32m+[m
+[32m+[m[32m.env[m
+[32m+[m[32m# Python virtual environments[m
+[32m+[m[32m.venv/[m
+[32m+[m[32mvenv/[m
+[32m+[m[32m__pycache__/[m
+[32m+[m[32m*.pyc[m
+[32m+[m
+[32m+[m[32m# Environment variables and secrets[m
+[32m+[m[32m.env[m
+[32m+[m[32m.env.*[m
+[32m+[m[32m!.env.example[m
+[32m+[m
+[32m+[m[32m# Astro[m
+[32m+[m[32m.astro/[m
+[32m+[m
+[32m+[m[32m# dbt generated files[m
+[32m+[m[32mecommerce_analytics/target/[m
+[32m+[m[32mecommerce_analytics/logs/[m
+[32m+[m[32mecommerce_analytics/dbt_packages/[m
+[32m+[m
+[32m+[m[32m# IDE[m
+[32m+[m[32m.vscode/[m
+[32m+[m
+[32m+[m[32m# OS files[m
+[32m+[m[32m.DS_Store[m
+[32m+[m[32mThumbs.db[m
+\ No newline at end of file[m
