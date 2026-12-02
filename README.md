@@ -1,3 +1,7 @@
+Documentation: https://docs.google.com/document/d/1MXLR4RGS5jAE5fHt0VEz8dsBC-nw13MNY8ye087m-KY/edit?tab=t.0
+Video reference : https://www.youtube.com/watch?v=AmRvNJaECqo
+https://www.youtube.com/watch?v=Y_vQyMljDsE&t=2805s
+
 Overview
 ========
 
